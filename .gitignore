@@ -1,0 +1,15 @@
+# Scoring workbooks and exports — keep client data out of the repo
+*.xlsx
+*.xls
+*.csv
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
